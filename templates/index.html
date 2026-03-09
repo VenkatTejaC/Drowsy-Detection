@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drowsiness Detection</title>
+</head>
+<body>
+
+<h1>Drowsiness Detection System</h1>
+
+<button onclick="startCamera()">Turn On Camera</button>
+
+<br><br>
+
+<img id="videoFeed" width="640" height="480">
+
+<script>
+function startCamera() {
+    document.getElementById("videoFeed").src = "/video";
+}
+</script>
+
+</body>
+</html>
